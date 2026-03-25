@@ -1,0 +1,1 @@
+latest version 4 more leds and color seq change for different strip
